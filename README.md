@@ -1,76 +1,88 @@
-# Cybersecurity-90-Day-Challenge
+# Cybersecurity 90-Day Challenge
 
-> **90 Days. One Mission. Cybersecurity.**
+**90 Days. One Mission. Cybersecurity.**
 
-A hands-on, documented 90-day journey to strengthen cybersecurity fundamentals and practical skills through labs, scripts, investigations, CTF practice, and projects.
+A hands-on, documented 90-day journey to strengthen cybersecurity fundamentals through structured learning, practical exercises, research, and continuous improvement.
 
-## Mission
+## 🎯 Mission
 
-Build practical capability across:
+Build practical cybersecurity skills through consistent daily learning and hands-on practice.
 
-- Computer networking and security fundamentals
-- Linux administration and command-line workflows
-- Python for security automation
-- Network traffic analysis with Wireshark
-- Git and GitHub
-- Log analysis and SIEM fundamentals
-- Cloud security foundations
-- Ethical hacking in authorized lab environments
-- Technical documentation and placement preparation
+### Learning Objectives
 
-## Repository map
+- Understand computer networking and security fundamentals.
+- Develop Linux administration and command-line skills.
+- Learn Python for cybersecurity.
+- Understand network security and traffic analysis.
+- Explore web application security.
+- Learn system security and security monitoring fundamentals.
+- Understand cloud security concepts.
+- Improve technical problem-solving and documentation skills.
+
+## 📂 Repository Structure
 
 ```text
-.
+Cybersecurity-90-Day-Challenge/
+│
 ├── README.md
 ├── ROADMAP.md
 ├── PROGRESS.md
 ├── CONTRIBUTING.md
 ├── SECURITY.md
 ├── .gitignore
-├── daily-template/
+│
 ├── Week-01/
-│   └── Day-01/ ... Day-07/
-├── ...
+├── Week-02/
+├── Week-03/
+├── Week-04/
+├── Week-05/
+├── Week-06/
+├── Week-07/
+├── Week-08/
+├── Week-09/
+├── Week-10/
+├── Week-11/
+├── Week-12/
 ├── Week-13/
-│   └── Day-85/ ... Day-90/
-├── Tools/
-├── CTF-Writeups/
-├── Projects/
-├── Interview-Preparation/
+│
 └── Resources/
 ```
 
-## Daily workflow
+## 📅 Daily Learning Workflow
 
-1. Read the day's learning objectives.
-2. Study the concepts and record concise notes.
-3. Complete the practical exercise in a local lab or an explicitly authorized platform.
-4. Record commands, observations, and troubleshooting steps.
-5. Complete the knowledge check.
+1. Review the day's learning objectives.
+2. Study the concepts and understand the fundamentals.
+3. Complete the planned practical exercises in an authorized environment.
+4. Document commands, observations, and results.
+5. Review the concepts and test your understanding.
 6. Update `PROGRESS.md`.
-7. Commit your work with a clear message.
+7. Commit the completed work to GitHub.
 
-## Daily deliverables
+## 📝 Daily Deliverables
 
-Each day should contain:
+Each day's learning documentation should include:
 
-- `Notes.md` — concepts explained in your own words
-- `Practical.md` — lab steps, observations, and evidence references
-- `Commands.md` — useful commands with explanations
+- **Notes.md** – Concepts, explanations, and key takeaways.
+- **Practical.md** – Hands-on exercises, steps, and observations.
+- **Commands.md** – Useful commands with explanations.
 
-## Progress
+## 📈 Progress Tracking
 
-See [PROGRESS.md](PROGRESS.md) for the 90-day checklist and weekly review.
+Use [PROGRESS.md](PROGRESS.md) to track daily learning activities and weekly reviews.
 
-## Learning source
+## 📚 Learning Resources
 
-The initial inspiration is [90DaysOfCyberSecurity by Farhan Ashraf](https://github.com/farhanashrafdev/90DaysOfCyberSecurity). This repository is an independently maintained learning journal. Check the original source for its current daily sequence and record the exact source links in your notes.
+The `Resources/` folder contains useful references, documentation, learning materials, and study links.
 
-## Safety and ethics
+## 🔐 Safety and Ethics
 
-Only test systems you own or have explicit permission to assess. Use intentionally vulnerable lab environments and authorized CTF targets. Do not publish credentials, tokens, personal data, private reports, or sensitive network captures.
+- Practice only on systems you own or have explicit permission to test.
+- Use authorized labs and intentionally vulnerable environments.
+- Never publish passwords, API keys, tokens, personal data, or confidential information.
+- Follow responsible disclosure and ethical cybersecurity practices.
 
-## Disclaimer
+## 🏁 Final Goal
 
-This repository documents education and authorized security practice. It is not a certification or a claim of professional qualification.
+Complete the 90-day challenge with a documented understanding of cybersecurity fundamentals, practical experience, and a GitHub portfolio demonstrating consistent learning and improvement.
+
+**Learn. Practice. Document. Improve.**
