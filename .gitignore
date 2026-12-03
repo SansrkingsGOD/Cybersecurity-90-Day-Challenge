@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Virtual machines and lab files
+*.ova
+*.vmdk
+*.vdi
+
+# Logs and captures
+*.log
+*.pcap
+*.pcapng
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor settings
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.bak
